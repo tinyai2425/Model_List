@@ -1,0 +1,19 @@
+{
+  "model_name": "Qwen2.5-Coder-7B-Instruct",
+  "model_type": "text",
+  "model_local_path": "../../Git_code/Qwen2.5-Coder-7B-Instruct/Qwen25-Coder-7B-Instruct-OMC-20251024.zip",
+  "model_cloud_path": "https://ai.gitcode.com/openharmony-models/Qwen2.5-Coder-7B-Instruct/blob/master/Qwen25-Coder-7B-Instruct-OMC-20251024.zip",
+  "update_time":"",
+  "family": "qwen2",
+  "families": ["qwen2"],
+  "task": ["code", "text_generation", "chat"],
+  "function": [],
+  "license": "apache-2.0",
+  "context_length": "4K",
+  "parameter_size": "7B",
+  "quantization_level": "Q4_0",
+  "model_format": "omc",
+  "model_version": "v1.0",
+  "ddk_version": "v1.0",
+  "owner": "Huawei"
+}

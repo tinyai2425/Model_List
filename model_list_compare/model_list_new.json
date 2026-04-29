@@ -1,0 +1,42 @@
+{
+    "LLM": [
+        {
+            "name": "DeepSeek-R1-Distill-Qwen-7B",
+            "model_version": "v1.0",
+            "ddk_version": "v1.0",
+            "download": "https://modelers.cn/coderepo/web/v1/file/HarmonyAI/Alpha/main/media/DeepSeek-R1-Distill-Qwen-7B-OMC-20250723.zip",
+            "modified_at": "2025-07-27T18:18:38.079370583:-0800",
+            "owned_by": "Huawei",
+            "size": 3522515827,
+            "digest": "73a9644187481061f1c0ab2c468210c23dc69cec7a4b24bc3e8a1d0c777f798d",
+            "details": {
+                "format": "omc",
+                "family": "qwen2",
+                "families": [
+                    "qwen"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0"
+            }
+        },
+        {
+            "name": "Qwen25-7B-Instruct",
+            "model_version": "v1.0",
+            "ddk_version": "v1.0",
+            "download": "https://modelers.cn/coderepo/web/v1/file/HarmonyAI/Alpha/main/media/Qwen25-7B-Instruct-OMC-20250723.zip",
+            "modified_at": "2025-07-27T18:21:16.744918583:-0800",
+            "owned_by": "Huawei",
+            "size": 3647824486,
+            "digest": "4c83097a2e3a02d5175ec1c3bddcdd3055df168a0ac5800a2da202c0a00e46b0",
+            "details": {
+                "format": "omc",
+                "family": "qwen2",
+                "families": [
+                    "qwen"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0"
+            }
+        }
+    ]
+}

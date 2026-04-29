@@ -1,0 +1,20 @@
+{
+    "name": "Qwen3-1.7B",
+    "type": "text",
+    "model_version": "v1.0",
+    "ddk_version": "v1.0",
+    "download": "https://ai.gitcode.com/openharmony-models/Qwen3-1.7B/resolve/master/Qwen3-17B-OMC-20251024.zip",
+    "modified_at": "2025-11-06T00:56:04.945285583:-0800",
+    "owned_by": "Huawei",
+    "size": 967895765,
+    "digest": "8b3ee55be0cd6d4eb69a7d20f5e00122e6dd4472e1e6611cf8c3f88d056631ae",
+    "details": {
+        "format": "omc",
+        "family": "qwen3",
+        "families": [
+            "qwen3"
+        ],
+        "parameter_size": "1.7B",
+        "quantization_level": "Q4_0"
+    }
+}

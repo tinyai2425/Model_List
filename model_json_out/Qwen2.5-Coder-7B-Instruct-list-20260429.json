@@ -1,0 +1,28 @@
+{
+    "name": "Qwen2.5-Coder-7B-Instruct",
+    "type": "text",
+    "model_version": "v1.0",
+    "ddk_version": "v1.0",
+    "download": "https://ai.gitcode.com/openharmony-models/Qwen2.5-Coder-7B-Instruct/resolve/master/Qwen25-Coder-7B-Instruct-OMC-20251024.zip",
+    "modified_at": "2026-04-28T19:34:19.808432583:-0800",
+    "owned_by": "Huawei",
+    "size": 3645225622,
+    "digest": "5d81580e625df8fc593a683e9351b073cc102317f19be7193aa62f50db629883",
+    "details": {
+        "format": "omc",
+        "family": "qwen2",
+        "families": [
+            "qwen2"
+        ],
+        "task": [
+            "code",
+            "text_generation",
+            "chat"
+        ],
+        "function": [],
+        "license": "apache-2.0",
+        "context_length": "4K",
+        "parameter_size": "7B",
+        "quantization_level": "Q4_0"
+    }
+}

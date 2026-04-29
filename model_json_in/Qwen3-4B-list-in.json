@@ -1,0 +1,19 @@
+{
+  "model_name": "Qwen3-4B",
+  "model_type": "text",
+  "model_local_path": "../../Git_code/Qwen3-4B/Qwen3-4B-OMC-20250923.zip",
+  "model_cloud_path": "https://ai.gitcode.com/openharmony-models/Qwen3-4B/blob/master/Qwen3-4B-OMC-20250923.zip",
+  "update_time":"2025-09-23T05:43:11.717864583:-0800",
+  "family": "qwen3",
+  "families": ["qwen3"],
+  "task": ["text_generation", "chat"],
+  "function": ["thinking"],
+  "license": "apache-2.0",
+  "context_length": "4K",
+  "parameter_size": "4B",
+  "quantization_level": "Q4_0",
+  "model_format": "omc",
+  "model_version": "v1.0",
+  "ddk_version": "v1.0",
+  "owner": "Huawei"
+}

@@ -1,0 +1,20 @@
+{
+    "name": "bge-m3",
+    "type": "embed",
+    "model_version": "v1.0",
+    "ddk_version": "v1.0",
+    "download": "https://ai.gitcode.com/openharmony-models/bge-m3/resolve/master/bge-m3-OMC-20251027.zip",
+    "modified_at": "2025-11-02T18:35:17.742590583:-0800",
+    "owned_by": "Huawei",
+    "size": 765814014,
+    "digest": "8906cc8190cdd71e5ba7af934007d5a8dbcaf503ce97b36c8372cf15b69d5673",
+    "details": {
+        "format": "omc",
+        "family": "xlm-roberta",
+        "families": [
+            "xlm-roberta"
+        ],
+        "parameter_size": "0.57B",
+        "quantization_level": "Q8_0"
+    }
+}
