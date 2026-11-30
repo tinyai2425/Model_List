@@ -1,0 +1,119 @@
+{
+    "LLM": [
+        {
+            "name": "DeepSeek-R1-Distill-Qwen-7B",
+            "type": "text",
+            "model_version": "v1.0",
+            "ddk_version": "v1.0",
+            "download": "https://ai.gitcode.com/openharmony-models/DeepSeek-R1-Distill-Qwen-7B/resolve/master/DeepSeek-R1-Distill-Qwen-7B-K0200-20260624.zip",
+            "modified_at": "2026-06-26T00:40:49.397972583:-0800",
+            "owned_by": "Huawei",
+            "size": 3504324722,
+            "digest": "bf192fd796d9f0789c64d04a6d0fed9983db2be949459de5483013a162f1cd8d",
+            "details": {
+                "format": "omc",
+                "family": "qwen2",
+                "families": [
+                    "qwen2"
+                ],
+                "task": [
+                    "text_generation",
+                    "chat"
+                ],
+                "function": [
+                    "thinking"
+                ],
+                "license": "mit",
+                "context_length": "4K",
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0"
+            }
+        },
+        {
+            "name": "Qwen3-4B",
+            "type": "text",
+            "model_version": "v1.0",
+            "ddk_version": "v1.0",
+            "download": "https://ai.gitcode.com/openharmony-models/Qwen3-4B/resolve/master/Qwen3-4B-K0200-20260624.zip",
+            "modified_at": "2026-06-26T00:44:19.384436583:-0800",
+            "owned_by": "Huawei",
+            "size": 2004902994,
+            "digest": "78608b3404e4b25a51d1ed772b9968ab80fae6fd38a16f7258740e03a9f66453",
+            "details": {
+                "format": "omc",
+                "family": "qwen3",
+                "families": [
+                    "qwen3"
+                ],
+                "task": [
+                    "text_generation",
+                    "chat"
+                ],
+                "function": [
+                    "thinking"
+                ],
+                "license": "apache-2.0",
+                "context_length": "4K",
+                "parameter_size": "4B",
+                "quantization_level": "Q4_0"
+            }
+        },
+        {
+            "name": "Qwen3-8B",
+            "type": "text",
+            "model_version": "v1.0",
+            "ddk_version": "v1.0",
+            "download": "https://ai.gitcode.com/openharmony-models/Qwen3-8B/resolve/master/Qwen3-8B-K0200-20260624.zip",
+            "modified_at": "2026-06-26T00:48:40.823279583:-0800",
+            "owned_by": "Huawei",
+            "size": 3758142264,
+            "digest": "2b6bf5c36ad926e8a0fc57b4a7976d62e401eaa58e24154e65de7c96c2148922",
+            "details": {
+                "format": "omc",
+                "family": "qwen3",
+                "families": [
+                    "qwen3"
+                ],
+                "task": [
+                    "text_generation",
+                    "chat"
+                ],
+                "function": [
+                    "thinking"
+                ],
+                "license": "apache-2.0",
+                "context_length": "4K",
+                "parameter_size": "8B",
+                "quantization_level": "Q4_0"
+            }
+        },
+        {
+            "name": "Qwen25-7B-Instruct",
+            "type": "text",
+            "model_version": "v1.0",
+            "ddk_version": "v1.0",
+            "download": "https://ai.gitcode.com/openharmony-models/Qwen25-7B-Instruct/resolve/master/Qwen25-7B-Instruct-K0200-20260624.zip",
+            "modified_at": "2026-06-26T00:51:52.451656583:-0800",
+            "owned_by": "Huawei",
+            "size": 3473239888,
+            "digest": "3565bf63d6b961d67b443c49155b3769279a7457e93c51bc8596bfe45aecf502",
+            "details": {
+                "format": "omc",
+                "family": "qwen2",
+                "families": [
+                    "qwen2"
+                ],
+                "task": [
+                    "text_generation",
+                    "chat"
+                ],
+                "function": [],
+                "license": "apache-2.0",
+                "context_length": "4K",
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0"
+            }
+        }
+    ],
+    "WhiteList": []
+}

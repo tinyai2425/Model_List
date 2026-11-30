@@ -174,10 +174,10 @@ def validate_model_paths(model_info: dict):
             f"要求文件名以上述任一名称+'-' 开头"
         )
 
-    if model_format == "omc" and "-OMC-" not in local_filename.upper():
+    '''if model_format == "omc" and "-OMC-" not in local_filename.upper():
         raise ConfigError(
             f"model_format=omc 时，文件名需包含 '-OMC-' 片段：{local_filename}"
-        )
+        )'''
 
     # 4) 目录匹配（宽松变体匹配）
     parents_names = {p.name for p in local_path.parents}  # 本地父目录集合

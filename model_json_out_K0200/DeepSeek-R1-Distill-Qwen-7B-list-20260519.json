@@ -1,0 +1,29 @@
+{
+    "name": "DeepSeek-R1-Distill-Qwen-7B",
+    "type": "text",
+    "model_version": "v1.0",
+    "ddk_version": "v1.0",
+    "download": "https://ai.gitcode.com/openharmony-models/DeepSeek-R1-Distill-Qwen-7B/resolve/master/DeepSeek-R1-Distill-Qwen-7B-K0200-20260518.zip",
+    "modified_at": "2026-05-18T23:27:39.773554583:-0800",
+    "owned_by": "Huawei",
+    "size": 3503417336,
+    "digest": "fde2afd12db137c260056f6146e2360f046363de25cfcd5248ad7f55ffef49a3",
+    "details": {
+        "format": "omc",
+        "family": "qwen2",
+        "families": [
+            "qwen2"
+        ],
+        "task": [
+            "text_generation",
+            "chat"
+        ],
+        "function": [
+            "thinking"
+        ],
+        "license": "mit",
+        "context_length": "4K",
+        "parameter_size": "7B",
+        "quantization_level": "Q4_0"
+    }
+}

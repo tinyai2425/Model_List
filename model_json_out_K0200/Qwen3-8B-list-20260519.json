@@ -1,0 +1,29 @@
+{
+    "name": "Qwen3-8B",
+    "type": "text",
+    "model_version": "v1.0",
+    "ddk_version": "v1.0",
+    "download": "https://ai.gitcode.com/openharmony-models/Qwen3-8B/resolve/master/Qwen3-8B-K0200-20260518.zip",
+    "modified_at": "2026-05-18T23:28:53.479640583:-0800",
+    "owned_by": "Huawei",
+    "size": 3757035151,
+    "digest": "1b9fdeabcfbadbc1a848abb346ed1fd5c87f7f5b20ffd662adfad8a9d1defd32",
+    "details": {
+        "format": "omc",
+        "family": "qwen3",
+        "families": [
+            "qwen3"
+        ],
+        "task": [
+            "text_generation",
+            "chat"
+        ],
+        "function": [
+            "thinking"
+        ],
+        "license": "apache-2.0",
+        "context_length": "4K",
+        "parameter_size": "8B",
+        "quantization_level": "Q4_0"
+    }
+}

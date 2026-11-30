@@ -1,0 +1,29 @@
+{
+    "name": "Qwen3.5-4B",
+    "type": "multimodal",
+    "model_version": "v1.0",
+    "ddk_version": "v1.0",
+    "download": "https://ai.gitcode.com/openharmony-models/Qwen3.5-4B/resolve/master/Qwen3.5-4B-K0200-20260922.zip",
+    "modified_at": "2026-09-23T18:27:33.474711583:-0800",
+    "owned_by": "Huawei",
+    "size": 2442177394,
+    "digest": "47b53742f6a6e01ce47c70ae4dd7b7c7b8b7bd5f46cf07ef348e5b52e00a0e11",
+    "details": {
+        "format": "omc",
+        "family": "qwen3_5",
+        "families": [
+            "qwen3_5"
+        ],
+        "task": [
+            "text_generation",
+            "chat"
+        ],
+        "function": [
+            "thinking"
+        ],
+        "license": "apache-2.0",
+        "context_length": "32K",
+        "parameter_size": "4B",
+        "quantization_level": "Q4_0"
+    }
+}

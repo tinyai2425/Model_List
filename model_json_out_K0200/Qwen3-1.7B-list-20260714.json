@@ -1,0 +1,29 @@
+{
+    "name": "Qwen3-1.7B",
+    "type": "text",
+    "model_version": "v1.0",
+    "ddk_version": "v1.0",
+    "download": "https://ai.gitcode.com/openharmony-models/Qwen3-1.7B/resolve/master/Qwen3-1.7B-K0200-20260713.zip",
+    "modified_at": "2026-07-13T17:36:09.422009583:-0800",
+    "owned_by": "Huawei",
+    "size": 1077777447,
+    "digest": "85a0bfd88b38dae80ccda0ee9b42f31877b3b67b2ee2a703ced8f3de1c4f543d",
+    "details": {
+        "format": "omc",
+        "family": "qwen3",
+        "families": [
+            "qwen3"
+        ],
+        "task": [
+            "text_generation",
+            "chat"
+        ],
+        "function": [
+            "thinking"
+        ],
+        "license": "apache-2.0",
+        "context_length": "4K",
+        "parameter_size": "1.7B",
+        "quantization_level": "Q4_0"
+    }
+}
